@@ -670,6 +670,13 @@ img {
   color: var(--text-primary);
 }
 
+.sms-consent {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: -4px;
+}
+
 /* ===== FOOTER ===== */
 .footer {
   padding: 40px 0;
@@ -691,6 +698,17 @@ img {
 .footer-copy {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+.footer-copy a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: var(--transition);
+}
+
+.footer-copy a:hover {
+  color: var(--accent-light);
 }
 
 /* ===== FORM SUCCESS STATE ===== */
